@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-focus"
+version = "0.1.0"
+description = "Fit MCP tool catalogs to a task and serve the selected tools under their original names"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+demo = ["mcp-server-git==2026.12.11"]
+
+[project.scripts]
+mcp-focus = "mcp_focus.cli:main"
+
+[project.urls]
+Repository = "https://github.com/tomamateimihaii/mcp-focus"
